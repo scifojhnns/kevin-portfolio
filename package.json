@@ -1,0 +1,11 @@
+{
+  "name": "data-analyst-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "add": "node scripts/add-project.js",
+    "setup": "bash scripts/01-setup-github.sh",
+    "deploy": "bash scripts/02-deploy-vercel.sh"
+  }
+}
